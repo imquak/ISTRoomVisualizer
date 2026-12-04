@@ -12,8 +12,8 @@ O **IST Room Visualizer** é uma aplicação desenhada para ajudar os estudantes
 * **Procurador de Salas Livres**
 * **Integração com o FénixEdu (OAuth2):** Autentica-te com a tua conta do Técnico para consultar o teu horário de aulas e localizar as salas diretamente no mapa.
 ## **Arquitetura**
-* **Frontend:** Next.js 16 (App Router, React 19, Tailwind CSS) hosted na **Vercel** com CI/CD automático.
-* **Backend:** Microserviço em **Go 1.22** com rate limiter para a API do Fénix e base de dados SQLite.
+* **Frontend:** Next.js 16 (App Router, React 19, Tailwind CSS) hosted na plataforma **Vercel** com deployment automático.
+* **Backend:** Microservice em **Go** com rate limiter para a API do Fénix e base de dados SQLite.
 
 ---
 
